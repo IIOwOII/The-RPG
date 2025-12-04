@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/(0)_LoadingScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/(1)_Tutorial.unity
+    guid: cfad12368b35edf439f6331d66271d60
+  - enabled: 1
+    path: Assets/Scenes/2_Beginner's Road-1.unity
+    guid: 7c3b347e8fb69584a874ff6ff40c55de
+  - enabled: 1
+    path: Assets/Scenes/3_Beginner's Road-2.unity
+    guid: 0dc30d1eefe18144191a4fa918a1c29c
+  - enabled: 1
+    path: Assets/Scenes/4r_Beginner's Road-roost.unity
+    guid: ce81b5e65913b1e4299f247212406f9e
+  - enabled: 1
+    path: Assets/Scenes/5t_FirstRuins.unity
+    guid: c2ac150d4ebd2e04f9c20445bfdb9c7e
+  - enabled: 1
+    path: Assets/Scenes/6_Adventurer's Road-1.unity
+    guid: 31faf140acc5cfa439a829faf2ed08b2
+  - enabled: 1
+    path: Assets/Scenes/7_Adventurer's Road-2.unity
+    guid: ca576acab1c97314fa3775cbd6c5abd8
+  - enabled: 1
+    path: Assets/Scenes/8_Adventurer's Road-3.unity
+    guid: 0c0a4f85159956540b452e4ba9239004
+  - enabled: 1
+    path: Assets/Scenes/9t_SecondRuins.unity
+    guid: 414e94158847e34449e785b67c1c387c
+  - enabled: 1
+    path: Assets/Scenes/10r_SecondRuins-roost.unity
+    guid: 59e2c893c50b0a843b3dfc55afc3b908
+  - enabled: 1
+    path: Assets/Scenes/11_Challenger's Road-1.unity
+    guid: 0fe62fadda95b3c4ebc54a759f0e5ae2
+  - enabled: 1
+    path: Assets/Scenes/12_Challenger's Road-2.unity
+    guid: c3abf7855621e49408084e4049019131
+  - enabled: 1
+    path: Assets/Scenes/13_Challenger's Road-3.unity
+    guid: 83e5fac1de397284fbdd75f4ee6a0868
+  - enabled: 1
+    path: Assets/Scenes/14t_ThirdRuins.unity
+    guid: 2d558852c40ee4c408cbdf537d2e8f9a
+  - enabled: 1
+    path: Assets/Scenes/15r_ThirdRuins-roost.unity
+    guid: bdb6fd6fbde857d4c8fea5779c0b7149
+  - enabled: 1
+    path: Assets/Scenes/16_Spirit Forest-1.unity
+    guid: b75ea22a2eaffd5438b4e1cb6257d651
+  - enabled: 1
+    path: Assets/Scenes/17_Spirit Forest-2.unity
+    guid: 58a8091289b2df742ae8f7fc592e4fc8
+  - enabled: 1
+    path: Assets/Scenes/18t_Trace of Spirit.unity
+    guid: 359412ccb5c97c74da751395358cd80b
+  - enabled: 1
+    path: Assets/Scenes/19r_Trace of Spirit-roost.unity
+    guid: 95c4d0a337f11c740a38664fdd24baf2
+  - enabled: 1
+    path: Assets/Scenes/20_Spirit Forest-3.unity
+    guid: da64e231027f59a43a5d018c529b91a3
+  - enabled: 1
+    path: Assets/Scenes/21_Spirit Forest-4.unity
+    guid: 1e2627833125e39439d3ec29393d628f
+  - enabled: 1
+    path: Assets/Scenes/22b_The Place of Fantasy.unity
+    guid: db7d795644e9442489aedb05b910717d
+  - enabled: 1
+    path: Assets/Scenes/23a_The Altar of Fantasy.unity
+    guid: b641507b9ea604445ba57bb657e2724a
+  - enabled: 1
+    path: Assets/Scenes/(24)_WarpZone.unity
+    guid: 3cadd8be8dbcb3f4794db9d8faaea0e5
+  - enabled: 1
+    path: Assets/Scenes/25_Byway-1.unity
+    guid: 89c4fd0719f3db44bb3a1489cbbc0abf
+  - enabled: 1
+    path: Assets/Scenes/26_Byway-2.unity
+    guid: 126d5404a5e74a048ae20f60dbb3210a
+  - enabled: 1
+    path: Assets/Scenes/27_Ancient Castle Front.unity
+    guid: 3558eb79d9e4504408884f531aae7a07
+  - enabled: 1
+    path: Assets/Scenes/28r_Ancient Castle Front-roost.unity
+    guid: 2cd8455b37486474e9f99f18178dcda8
+  - enabled: 1
+    path: Assets/Scenes/29_Ancient Castle-1F.unity
+    guid: 81908ca32b3709f4197a31a2be33f2bf
+  - enabled: 1
+    path: Assets/Scenes/30_Ancient Castle-2F.unity
+    guid: ffe8e9592b510ca4890ca19abde969ae
+  - enabled: 1
+    path: Assets/Scenes/31_Ancient Castle-2F balcony.unity
+    guid: c4bf9a21dc653d54794c6cf311174659
+  - enabled: 1
+    path: Assets/Scenes/32_Ancient Castle-3F.unity
+    guid: 22f2ca0159f6f4341886326c5780ba3f
+  - enabled: 1
+    path: Assets/Scenes/33_Ancient Castle-4F.unity
+    guid: 0b6357f4166ff994da5583e704ab29e1
+  - enabled: 1
+    path: Assets/Scenes/34r_Ancient Castle-4F roost.unity
+    guid: 66a97d5292f4f1a48939742114f427c9
+  - enabled: 1
+    path: Assets/Scenes/35b_The Throne of Reminiscence.unity
+    guid: bf5a9abe3c1fdf24aa3000de9536376b
+  - enabled: 1
+    path: Assets/Scenes/36a_The Alter of Reminiscence.unity
+    guid: a5375429335e6524185a1fa35b5177ca
+  - enabled: 1
+    path: Assets/Scenes/37_Road to Ferry.unity
+    guid: e0925c32e0a6d6f4eb53e830da38d530
+  - enabled: 1
+    path: Assets/Scenes/38_Ferry.unity
+    guid: 54416312481b55644bc225adaa50a191
+  - enabled: 1
+    path: Assets/Scenes/39_Silent Snow Mountain-1.unity
+    guid: af0ddb7c3c675d248b59bac2c7a2265d
+  - enabled: 1
+    path: Assets/Scenes/40_Silent Snow Mountain-2.unity
+    guid: fdf4ddb9186a6454abe2158402679f8c
+  - enabled: 1
+    path: Assets/Scenes/41_Silent Snow Mountain-3.unity
+    guid: a8097d3ee65fa4f48aaa6749c3252657
+  m_configObjects: {}
